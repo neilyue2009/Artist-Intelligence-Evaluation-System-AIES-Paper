@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: Please cite the language version consulted. See README.md for both citation formats.
+title: Conceptual and Theoretical Foundations of the Artist Intelligence Evaluation System / 艺人智能评估系统的概念提出与理论探讨
+authors:
+- family-names: Yue
+  given-names: Neil
+  affiliation: STELLAR ERA
+version: 1.0.0
+url: https://github.com/neilyue2009/Artist-Intelligence-Evaluation-System-AIES-Paper
+doi: 10.5281/zenodo.25158898
+preferred-citation:
+  doi: 10.5281/zenodo.25158898
+  url: https://github.com/neilyue2009/Artist-Intelligence-Evaluation-System-AIES-Paper
+  type: generic
+  title: 'Conceptual and Theoretical Foundations of the Artist Intelligence Evaluation System: Assessing the Value of Persona-Based IP in Entertainment and Media: Rationale and Implications'
+  authors:
+  - family-names: Yue
+    given-names: Neil
+  year: 2026
+  version: 1.0.0
+  notes: 'Preprint. Chinese title: 艺人智能评估系统的概念提出与理论探讨'

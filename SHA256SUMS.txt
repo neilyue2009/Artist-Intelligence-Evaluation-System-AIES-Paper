@@ -1,0 +1,2 @@
+4ea564408573f18cb25b3572c0894c8682627be71aefce0658e36862b0a45a82  papers/Conceptual and Theoretical Foundations of the Artist Intelligence Evaluation System.pdf
+fcdf88bd77b272e2ba9e06c9d0fcf3f2f5d100d9d573b707ee1f3d6665763ef8  papers/艺人智能评估系统的概念提出与理论探讨.pdf
